@@ -20,7 +20,7 @@
     <tags>unicorn-taf automation tests testadapter visualstudio dotnet</tags>
     <dependencies>
       <group targetFramework="net462"/>
-      <group targetFramework="netcoreapp3.1"/>
+      <group targetFramework="net6.0"/>
     </dependencies>
   </metadata>
   <files>
@@ -31,10 +31,10 @@
     <file src="bin\Release\net462\unicorn.taf.api.dll" target="build\net462" />
     <file src="bin\Release\net462\unicorn.taf.core.dll" target="build\net462" />
     <file src="Unicorn.TestAdapter.props" target="build\net462" />
-    <file src="bin\Release\netcoreapp3.1\unicorn.testadapter.dll" target="build\netcoreapp3.1" />
-    <file src="bin\Release\netcoreapp3.1\unicorn.testadapter.pdb" target="build\netcoreapp3.1" />
-    <file src="bin\Release\netcoreapp3.1\unicorn.taf.api.dll" target="build\netcoreapp3.1" />
-    <file src="bin\Release\netcoreapp3.1\unicorn.taf.core.dll" target="build\netcoreapp3.1" />
-    <file src="Unicorn.TestAdapter.props" target="build\netcoreapp3.1" />
+    <file src="bin\Release\net6.0\unicorn.testadapter.dll" target="build\net6.0" />
+    <file src="bin\Release\net6.0\unicorn.testadapter.pdb" target="build\net6.0" />
+    <file src="bin\Release\net6.0\unicorn.taf.api.dll" target="build\net6.0" />
+    <file src="bin\Release\net6.0\unicorn.taf.core.dll" target="build\net6.0" />
+    <file src="Unicorn.TestAdapter.props" target="build\net6.0" />
   </files>
 </package>
